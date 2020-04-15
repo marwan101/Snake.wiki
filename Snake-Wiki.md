@@ -18,8 +18,8 @@ In this game, the character that player operated is a snake. Player can control 
 ## TODO
 Add the comment to the code to make others have a better understand to the code.
 ## BUG
-Score is not displayed. 
-Game over is not displayed.
+* Score is not displayed. 
+* Game over is not displayed.
 ## FIXED
 
 
