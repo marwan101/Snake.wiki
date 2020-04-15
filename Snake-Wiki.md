@@ -11,8 +11,9 @@ Game Title: Snake
 
 ## Game screens and flow
 ![Capture](https://user-images.githubusercontent.com/62086442/79314007-c3027800-7f33-11ea-974e-a7e79df61b39.PNG)
-## Gameplay
 
+## Gameplay
+In this game, the character that player operated is a snake and the mission of the snake is eat the food to increase its length and will lose when touching to the obstacles. 
 ## TODO
 
 ## BUG
