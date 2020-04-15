@@ -6,3 +6,17 @@ Game Title: Snake
     * Marwan Mohamed - 101220566
     * Brendan Pek Chong - 101207815
     * Samuel Tiang Zheng Rong - 101214501
+
+## Overview of the Gameplay
+
+## Game screens and flow
+
+## Gameplay
+
+## TODO
+
+## BUG
+
+## FIXME
+
+
