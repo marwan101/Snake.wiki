@@ -15,11 +15,14 @@ Player need to control snake to the eat the yellow colour "food" to increase len
 
 ## Gameplay
 In this game, the character that player operated is a snake. Player can control the moving direction of the snake and the mission of the snake is eat the food to increase its length and will lose when touching to the obstacles. 
+
+When the snake eats itself, the game also over. The "food" despawns after sometime and spawns in another place. The user has to eat the "food" to score points and if the food despawns the user points are also penalised.
 ## TODO
 * Add the comment to the code to make others have a better understand to the code.
+* Look for more features to add in the game.
 ## BUG
 * Score is not displayed. 
 * Game over is not displayed.
 ## FIXED
-
+* Fixed bug where the game crashes when user loses.
 
