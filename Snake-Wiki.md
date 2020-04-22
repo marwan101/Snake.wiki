@@ -29,6 +29,6 @@ When the snake eats itself, the game also over. The "food" despawns after someti
 ## BUG
 
 ## FIXED
-* * Score is displayed.
+* Score is displayed.
 * Game over is displayed.
 
